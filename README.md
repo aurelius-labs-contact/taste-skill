@@ -196,8 +196,8 @@ Numbers at the top of the file are 1-10 dials:
 Created with taste-skill:
 
 <p>
-  <img src="examples/floria-top.webp" width="400" />
-  <img src="examples/floria-bottom.webp" width="400" />
+  <img src="examples/floria-top.webp" alt="Floria example site built with taste-skill, top sections" width="400" />
+  <img src="examples/floria-bottom.webp" alt="Floria example site built with taste-skill, lower sections" width="400" />
 </p>
 
 ## Support the project

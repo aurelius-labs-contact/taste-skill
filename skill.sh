@@ -20,6 +20,11 @@ declare -A SKILLS=(
 if [[ $# -eq 0 ]]; then
   echo "Usage: source ./skill.sh <skill-name>"
   echo "Available skills: ${!SKILLS[@]}"
-else
+elif [[ -n "$1" && -n "${SKILLS[$1]+set}" ]]; then
   echo "${SKILLS[$1]}"
+else
+  echo "Unknown skill: $1" >&2
+  echo "Available skills: ${!SKILLS[@]}" >&2
+  # `return` when sourced (as the usage line suggests), `exit` when executed.
+  return 1 2>/dev/null || exit 1
 fi
